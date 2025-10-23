@@ -21,11 +21,11 @@ function App() {
 
 
   return (
-    <>
-    <Inicio/>
-    <Header/>
-    <Footer/>
-    </>
+    <div>
+      <Inicio/>
+      <Header/>
+      <Footer/>
+    </div>
   )
 }
 
