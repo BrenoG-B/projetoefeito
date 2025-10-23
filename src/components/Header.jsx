@@ -1,5 +1,5 @@
 import styles from '../css/header.module.css'
-import Imagem from '../assets/img/imagem.jpg'
+import Imagem from '../assets/img/imagem1.jpg'
 
 const Header = () => {
 
